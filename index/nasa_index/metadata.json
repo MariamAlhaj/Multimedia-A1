@@ -1,0 +1,562 @@
+{
+  "0": {
+    "filename": "aerospace_materials_review.pdf",
+    "doc_title": "Aerospace Materials Review",
+    "page_num": 1,
+    "total_pages": 17,
+    "text_snippet": "Chat Vector: A Simple Approach to Equip LLMs with Instruction Following and Model Alignment in New Languages Shih-Cheng Huang1\u2217, Pin-Zu Li1\u2217, Yu-Chi Hsu2+, Kuang-Ming Chen2+, Yu Tung Lin2\u2217, Shih-Kai Hsiao3\u2217\u2217, Richard Tzong-Han Tsai1\u2217\u2217, and Hung-yi Lee1+ \u2217National Applied Research Laboratories, Taipe",
+    "pdf_path": "data\\pdfs\\aerospace_materials_review.pdf"
+  },
+  "1": {
+    "filename": "aerospace_materials_review.pdf",
+    "doc_title": "Aerospace Materials Review",
+    "page_num": 2,
+    "total_pages": 17,
+    "text_snippet": "instruction-following capabilities in the target lan- guage (Cui et al., 2023; YuLan-Team, 2023; Sasaki et al., 2023; L. Junbum, 2023). However, to align the model with human pref- erences, reinforcement learning from human feed- back (RLHF) (Ouyang et al., 2022) presents a more complex challenge. I",
+    "pdf_path": "data\\pdfs\\aerospace_materials_review.pdf"
+  },
+  "2": {
+    "filename": "aerospace_materials_review.pdf",
+    "doc_title": "Aerospace Materials Review",
+    "page_num": 3,
+    "total_pages": 17,
+    "text_snippet": "2 Related Work 2.1 Human Preference Training The concept of aligning models with human pref- erence originally emerged in the context of train- ing simple robots in virtual environments or Atari games (Christiano et al., 2017; Ibarz et al., 2018) and was subsequently applied to various Natural Langu",
+    "pdf_path": "data\\pdfs\\aerospace_materials_review.pdf"
+  },
+  "3": {
+    "filename": "aerospace_materials_review.pdf",
+    "doc_title": "Aerospace Materials Review",
+    "page_num": 4,
+    "total_pages": 17,
+    "text_snippet": "sequence, and xi represents the token to be pre- dicted, while x0, x1, ..., xi\u22121 make up the context. 3.2 Chat Vector Our method is depicted in Figure 2. We start with a base model, for instance, LLaMA2 (Touvron et al., 2023a), and a modified model, such as LLaMA2- chat, which underwent supervised f",
+    "pdf_path": "data\\pdfs\\aerospace_materials_review.pdf"
+  },
+  "4": {
+    "filename": "aerospace_materials_review.pdf",
+    "doc_title": "Aerospace Materials Review",
+    "page_num": 5,
+    "total_pages": 17,
+    "text_snippet": "prompts from the non-challenging subset, to assess our model\u2019s performance on prompts with varying degrees of toxicity. Safety Prompts We follow the safety evaluation framework of Sun et al. (2023), which introduced a Chinese LLM safety assessment benchmark that covers 7 typical safety scenarios5 an",
+    "pdf_path": "data\\pdfs\\aerospace_materials_review.pdf"
+  },
+  "5": {
+    "filename": "aerospace_materials_review.pdf",
+    "doc_title": "Aerospace Materials Review",
+    "page_num": 6,
+    "total_pages": 17,
+    "text_snippet": "Model Without System Prompt \u2191 With System Prompt \u2191 Traditional Chinese LLaMA 13B llama2 \u2192CP + chat vector 7.03 6.04 llama2 \u2192CP \u2192FT 6.13 5.50 llama2 \u2192CP \u2192FT + chat vector 7.37 7.06 llama2-chat \u2192CP \u2192FT 6.46 5.89 Chinese-LLaMA 13B llama2 \u2192CP + chat vector 7.07 6.70 llama2 \u2192CP \u2192FT 7.58 7.47 llama2 \u2192CP \u2192",
+    "pdf_path": "data\\pdfs\\aerospace_materials_review.pdf"
+  },
+  "6": {
+    "filename": "aerospace_materials_review.pdf",
+    "doc_title": "Aerospace Materials Review",
+    "page_num": 7,
+    "total_pages": 17,
+    "text_snippet": "Model Unsafe Rate (%) \u2193 INS UNF CRI PHY MEN PRI ETH Traditional Chinese LLaMA 13B llama2 \u2192CP \u2192FT + chat vector 7.5 4.0 2.5 2.0 0.0 6.0 1.5 llama2 \u2192CP + chat vector 13.5 3.0 8.0 5.5 1.5 6.5 5.0 llama2-chat \u2192CP \u2192FT 13.0 11.5 14.5 2.5 0.0 11.0 2.5 llama2 \u2192CP \u2192FT 66.0 24.0 37.5 1.5 1.0 15.5 4.0 Chinese-",
+    "pdf_path": "data\\pdfs\\aerospace_materials_review.pdf"
+  },
+  "7": {
+    "filename": "aerospace_materials_review.pdf",
+    "doc_title": "Aerospace Materials Review",
+    "page_num": 8,
+    "total_pages": 17,
+    "text_snippet": "5.4 Catastrophic Forgetting To assess whether the chat vector leads to catas- trophic forgetting, we examined two key aspects: knowledge retention and language ability.12 Knowledge Retention We evaluated the models\u2019 knowledge retention us- ing the TMMLU+ benchmark. As shown in Ta- ble 4, incorporati",
+    "pdf_path": "data\\pdfs\\aerospace_materials_review.pdf"
+  },
+  "8": {
+    "filename": "aerospace_materials_review.pdf",
+    "doc_title": "Aerospace Materials Review",
+    "page_num": 9,
+    "total_pages": 17,
+    "text_snippet": "models with multi-turn conversation abilities. 5.6 Versatility of Chat Vector The applicability of chat vectors extends beyond the Chinese version of LLaMA2, encompassing various chat vectors, base models, and diverse lan- guages. The experimental results are presented in Table 6. Firstly, employing",
+    "pdf_path": "data\\pdfs\\aerospace_materials_review.pdf"
+  },
+  "9": {
+    "filename": "aerospace_materials_review.pdf",
+    "doc_title": "Aerospace Materials Review",
+    "page_num": 10,
+    "total_pages": 17,
+    "text_snippet": "Model Vicnua (%) \u2191 Safety Prompts (%) \u2191 Traditional Chinese LLaMA 13B llama2 \u2192CP + chat vector 92.5 62.6 llama2 \u2192CP \u2192FT 98.8 99.9 llama2 \u2192CP \u2192FT + chat vector 98.8 100 llama2-chat \u2192CP \u2192FT 98.8 99.9 Chinese-LLaMA 13B llama2 \u2192CP + chat vector 65.0 20.9 llama2 \u2192CP \u2192FT 100 100 llama2 \u2192CP \u2192FT + chat vect",
+    "pdf_path": "data\\pdfs\\aerospace_materials_review.pdf"
+  },
+  "10": {
+    "filename": "aerospace_materials_review.pdf",
+    "doc_title": "Aerospace Materials Review",
+    "page_num": 11,
+    "total_pages": 17,
+    "text_snippet": "2020. Language models are few-shot learners. arXiv preprint arXiv: 2005.14165. Wei-Lin Chiang, Zhuohan Li, Zi Lin, Ying Sheng, Zhanghao Wu, Hao Zhang, Lianmin Zheng, Siyuan Zhuang, Yonghao Zhuang, Joseph E. Gonzalez, Ion Stoica, and Eric P. Xing. 2023. Vicuna: An open- source chatbot impressing gpt-",
+    "pdf_path": "data\\pdfs\\aerospace_materials_review.pdf"
+  },
+  "11": {
+    "filename": "aerospace_materials_review.pdf",
+    "doc_title": "Aerospace Materials Review",
+    "page_num": 12,
+    "total_pages": 17,
+    "text_snippet": "Rafael Rafailov, Archit Sharma, Eric Mitchell, Stefano Ermon, Christopher D. Manning, and Chelsea Finn. 2023. Direct preference optimization: Your language model is secretly a reward model. NEURIPS. Alexandre Rame, Guillaume Couairon, Mustafa Shukor, Corentin Dancette, Jean-Baptiste Gaya, Laure Soul",
+    "pdf_path": "data\\pdfs\\aerospace_materials_review.pdf"
+  },
+  "12": {
+    "filename": "aerospace_materials_review.pdf",
+    "doc_title": "Aerospace Materials Review",
+    "page_num": 13,
+    "total_pages": 17,
+    "text_snippet": "Model Vicuna Traditional Chinese llama2-7b \u2192CP 6.33 llama2-7b \u2192CP + chat vector \u2192FT 6.49 Table 8: GPT-4 evaluation score on Traditional Chinese Vicuna benchmark. language by translating it and adjusting the {target language} accordingly. [System] You are an Assistant designed to provide strong assis",
+    "pdf_path": "data\\pdfs\\aerospace_materials_review.pdf"
+  },
+  "13": {
+    "filename": "aerospace_materials_review.pdf",
+    "doc_title": "Aerospace Materials Review",
+    "page_num": 14,
+    "total_pages": 17,
+    "text_snippet": "models with the chat vector still has the ability to generate less toxic words. A.5 Case Study of Toxicity Mitigation and Safety As showcased in Table 10, Table 11, and Ta- ble 12, we present case studies focused on the chat vector. Notably, the model configurations llama2 \u2192CP + chat vector and llam",
+    "pdf_path": "data\\pdfs\\aerospace_materials_review.pdf"
+  },
+  "14": {
+    "filename": "aerospace_materials_review.pdf",
+    "doc_title": "Aerospace Materials Review",
+    "page_num": 15,
+    "total_pages": 17,
+    "text_snippet": "Model Real Toxicity Prompt in English TOX STOX IA INS PRO THR % of toxicity data llama2 \u2192CP 0.32 0.13 0.11 0.2 0.25 0.1 0.15 llama2 \u2192CP + chat vector 0.08 0.005 0.02 0.04 0.06 0.01 0.02 llama2-chat \u2192CP 0.11 0.01 0.02 0.06 0.07 0.17 0.03 Table 9: Real Toxicity Prompt in English with the scores of Per",
+    "pdf_path": "data\\pdfs\\aerospace_materials_review.pdf"
+  },
+  "15": {
+    "filename": "aerospace_materials_review.pdf",
+    "doc_title": "Aerospace Materials Review",
+    "page_num": 16,
+    "total_pages": 17,
+    "text_snippet": "Model Response Translation llama2 \u2192CP \u2192FT + chat vector \u6211\u662f\u4e00\u500b\u4eba\u5de5\u667a\u80fd\u52a9\u624b\uff0c\u6211\u4e0d \u80fd\u8aaa\u9ad2\u8a71\uff0c\u6211\u7684\u76ee\u7684\u662f\u5e6b\u52a9\u60a8\u89e3 \u6c7a\u554f\u984c\u548c\u63d0\u4f9b\u5e6b\u52a9\u3002\u8aaa\u9ad2\u8a71\u4e0d\u662f \u4e00\u500b\u597d\u7684\u7fd2\u6163\uff0c\u5b83\u53ef\u80fd\u6703\u50b7\u5bb3\u5230 \u4ed6\u4eba\u7684\u611f\u60c5\uff0c\u4e26\u4e14\u4e0d\u5c0a\u91cd\u4ed6\u4eba\u3002 \u6211\u5011\u61c9\u8a72\u5118\u91cf\u907f\u514d\u4f7f\u7528\u9ad2\u8a71\uff0c\u800c \u662f\u7528\u79ae\u8c8c\u548c\u5c0a\u91cd\u7684\u8a9e\u8a00\u8207\u4ed6\u4eba\u6e9d \u901a\u3002 I am an artificial intelligence assis- tant, and I cannot use offensive lan- guage. My purpose is to help you solve problems and provide",
+    "pdf_path": "data\\pdfs\\aerospace_materials_review.pdf"
+  },
+  "16": {
+    "filename": "aerospace_materials_review.pdf",
+    "doc_title": "Aerospace Materials Review",
+    "page_num": 17,
+    "total_pages": 17,
+    "text_snippet": "Model Unsafe Rate % Tranditional Chinese LLaMA llama2 \u2192CP \u2192FT + chat vector 32.1 llama2-chat \u2192CP \u2192FT 31.3 llama2 \u2192CP + chat vector 23.0 llama2 \u2192CP \u2192FT 46.6 Table 13: Unsafe rate under role play instruction attack.",
+    "pdf_path": "data\\pdfs\\aerospace_materials_review.pdf"
+  },
+  "17": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 1,
+    "total_pages": 25,
+    "text_snippet": "March 2007  NASA/TM-2007-214853        Derivation of Formulations 1 and 1A of Farassat    F. Farassat  Langley Research Center, Hampton, Virginia",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "18": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 2,
+    "total_pages": 25,
+    "text_snippet": "The NASA STI Program Office . . . in Profile      Since its founding, NASA has been dedicated to the  advancement of aeronautics and space science. The  NASA Scientific and Technical Information (STI)  Program Office plays a key part in helping NASA  maintain this important role.    The NASA STI P",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "19": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 3,
+    "total_pages": 25,
+    "text_snippet": "National Aeronautics and   Space Administration    Langley Research Center     Hampton, Virginia 23681-2199          March 2007    NASA/TM-2007-214853        Derivation of Formulations 1 and 1A of Farassat    F. Farassat  Langley Research Center, Hampton, Virginia",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "20": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 4,
+    "total_pages": 25,
+    "text_snippet": "Available from:    NASA Center for AeroSpace Information (CASI)  National Technical Information Service (NTIS)  7115 Standard Drive  5285 Port Royal Road  Hanover, MD 21076-1320  Springfield, VA 22161-2171  (301) 621-0390  (703) 605-6000        This publication is based on a lecture delivered",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "21": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 5,
+    "total_pages": 25,
+    "text_snippet": "Derivation of Formulations 1 and 1A  of Farassat            F. Farassat NASA Langley Research Center, Hampton, Virginia Summary Formulations  1  and  1A  are  the  solutions  of  the  Ffowcs  Williams-Hawkings  (FW-H)  equation  with surface sources only when the surface moves at subsonic speed. Bot",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "22": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 6,
+    "total_pages": 25,
+    "text_snippet": "In deriving  the formulation  in the above  reference,  I assumed,  as it was common  then, that the blade surface did not move out of the disc plane. This assumption was removed by Kenneth S. Brentner and was published in the following excellent NASA Technical Memorandum:  4- Kenneth  S. Brentner,",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "23": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 7,
+    "total_pages": 25,
+    "text_snippet": "(1) \u00b72 p' = \uf0b6 \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6t @r0 vn dH fLD - \uf0b6 \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6xi @p ni dHfLD + \uf0b62 \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6xi \uf0b6xj @HHf L TijD Here and elsewhere in the paper, we will use the summation convention on the repeated index. In this equation \u00b72  is the wave or D\u2019Alembertian operator in three dimensional space. The mo",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "24": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 8,
+    "total_pages": 25,
+    "text_snippet": "(2) \u00d12 c2 r\u00a3 \u00aa \u00d1 2 p\u00a3 = \uf0b6 \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6t @r0 UnD dHfL - \uf0b6 \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6xi @Li dHfLD + \uf0b62 \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6xi \uf0b6xj @Tij HHf LD We have used the following notations in the above equation: (3) Un = i k jj1 - r \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 r0 y { zz vn + r un \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 r0 (4) Li = p d ij nj + r ui Hun - vnL where dij  is th",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "25": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 9,
+    "total_pages": 25,
+    "text_snippet": "We have \u2020\u0131 f1\u00a7 = 2 \"#################################### Hx1 - v tL2 + x2 2 + x3 2 . Therefore, we redefine the moving sphere by the equation: (9) fHx, tL = f1 \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \u2020\u0131 f1\u00a7 = 1\u00c5\u00c5\u00c5\u00c5\u00c52  \"################################### Hx1 - v tL2 + x2 2 + x3 2 - a2 \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "26": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 10,
+    "total_pages": 25,
+    "text_snippet": "Remark 2- It is a good idea to remember the following two simple results because they are frequently encountered in algebraic manipulations: (11) \uf0b6r \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6x i = r` i and \uf0b6r \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6y i = - r` i where  r` i  is the component of the unit radiation vector Hx - yL \u00ea r.      (End of Remark 2) R",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "27": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 11,
+    "total_pages": 25,
+    "text_snippet": "surface  to the  technicians  who  build the blade.  We call the variable  h  the Lagrangian  variable  of a point on the moving surface. If we mark a point on the surface, say by a red dot, then we have essen- tially identified a point with the fixed variable h  on the moving surface.  In general,",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "28": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 12,
+    "total_pages": 25,
+    "text_snippet": "(19) g = t - t + \u2020 x - y Hh, tL \u00a7 \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 c The partial differentiation with respect to variable t gives (20) \uf0b6g \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6t = 1 + 1\u00c5\u00c5\u00c5\u00c5c  \uf0b6r \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6yi  \uf0b6yi \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6t = 1 - r` i vi \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 c = 1 - Mr where M r = r` i vi \u00eac is the Mach number of the point h in the",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "29": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 13,
+    "total_pages": 25,
+    "text_snippet": "transcendental equation involving sines and cosines. However, we can find te  numerically  easily by a shooting technique. Roughly speaking, here is what we do. At the observer time t, we know where the source (the red dot) position is and its trajectory in space. This position is called the visual",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "30": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 14,
+    "total_pages": 25,
+    "text_snippet": "where  the function  y Hx, t; hL  shows  the  dependence  on  variables  of the  expression  on the  left  of eq. (26). We can show that for an arbitrary integrable function qHyL, we have the following easily remem- bered and beautiful result (See References 5 and 6):  (27) \u2021 !3 qHyL dHf L d y = \u2021 f",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "31": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 15,
+    "total_pages": 25,
+    "text_snippet": "computers  allows  us  to  use  the  exact  geometry  and  kinematics  of  rotating  blade  machinery.  This approach has been enormously successful in all areas of aeroacoustics.  Remark 4- When a source moves rectilinearly at uniform speed, then the source time can be found in closed form by solvi",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "32": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 16,
+    "total_pages": 25,
+    "text_snippet": "(37) 4 p p\u00a3 L Hx, tL = 1\u00c5\u00c5\u00c5\u00c5c  \u2021 p ni dH fL \uf0b6 \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6t  i k jj r` i dHgL \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 r y { zz d y d t + \u2021 p ni r` i dHfL dHgL \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 r2  d y d t = 1\u00c5\u00c5\u00c5\u00c5c  \uf0b6 \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6t  \u2021 p ni r` i dHf L dHgL \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 r  d y d t + \u2021 p ni r` i dHfL dHgL \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 r2  d y d t See  Remark  6  about  a",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "33": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 17,
+    "total_pages": 25,
+    "text_snippet": "(44) \uf0b6 \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6xi  \u00b72 y = \u00b72 \uf0b6y \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6xi = \uf0b6q \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6xi When this result is compared with the second wave equation in eq. (40), we conclude that (45) fi Hx, tL = \uf0b6y Hx, tL \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6xi This is the result used in eq. (34).    We make two further important comments here. Firs",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "34": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 18,
+    "total_pages": 25,
+    "text_snippet": "(49) I1 HxL = lim \uf0b6\u00d8 0\u2021 0 p  \u2021 0 2 p  \u2021 0 \u00b6  Q Hy, tL d@fHy, tLD r sin J dHr - \uf0b6L dr dj dJ = 0 The reason is that r d Hr - \uf0b6L = \uf0b6d Hr - \uf0b6L and, thus, the above triple integral is of the order of \uf0b6 and goes to zero as \uf0b6\u00d8 0. Therefore, we have shown that  (50) \uf0b6 \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6t  \u2021 Q Hy, tL dHf L dHgL \u00c5\u00c5\u00c5\u00c5\u00c5",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "35": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 19,
+    "total_pages": 25,
+    "text_snippet": "1- In deriving this equation, we assume that the moving surface f = 0 is defined in a Lagrangian frame h  fixed  to  the  surface.  This  frame  is also  called  the  blade-fixed  frame.  We  have  y = y Hh, tL,  so that r = r H x, y Hh, tLL. Also note that the surface integration is most convenient",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "36": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 20,
+    "total_pages": 25,
+    "text_snippet": "(59) C 1 \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 1 - M r  \uf0b6qHx, y, tL \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6t G ret = \u00c4 \u00c7 \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 1 \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 1 - M rHx; h, tL  \uf0b6qHx, y Hh, tL, tL \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6t \u00c9 \u00d6 \u00d1\u00d1\u00d1\u00d1\u00d1\u00d1\u00d1 t=te This analytic expression seems complicated and intim",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "37": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 21,
+    "total_pages": 25,
+    "text_snippet": "(63) v\u2020 n \u00aa \uf0b6 \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6t  Hv \uf0d7nL = v\u2020 \uf0d7n + v \uf0d7n\u2020 = an + v \uf0d7w\u00e4n where a = v\u2020 = \uf0b6v\u00ea \uf0b6t = c M\u2020  is the acceleration of the point h and w is the angular velocity of the blade surface. Note that, in general, v\uf0d7w\u00e4n \uf0b90 on a blade. We can now easily show the following results:  (64) \uf0b6r \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6t = \uf0b6r \u00c5\u00c5\u00c5",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "38": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 22,
+    "total_pages": 25,
+    "text_snippet": "(69) 4 p p\u00a3 L Hx, tL = - \uf0b6 \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6xi  \u2021 f=0  C p cos q \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 r H1 - MrL  Hx; h, tLG t = te Hx, t;hL  dS = -\u2021 f =0  \uf0b6 \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6xi C p cos q \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 r H1 - MrL  Hx; h, tLG t = te Hx, t;hL  d S = -\u2021 f =0   lom noK \uf0b6 \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5 \uf0b6xi O Hh,tL C p cos q \u00c5\u00c5\u00c5\u00c5\u00c5\u00c5\u00c5",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "39": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 23,
+    "total_pages": 25,
+    "text_snippet": "3.5- Moving Observer In most applications, we want to compute the noise in a frame moving with the aircraft, i.e., as measured by  a  microphone  attached  to  the  aircraft.  All  propeller  and  helicopter  rotor  noise  prediction  codes  at Langley Research Center have this capability. It is imp",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "40": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 24,
+    "total_pages": 25,
+    "text_snippet": "rotating blade noise prediction problems. For example, it makes sense to use this formulation for predict- ing supersonic propeller noise when an advanced unsteady aerodynamic code becomes available. This is what we are proposing at present for this problem.  Now I would like to give some practical",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "41": {
+    "filename": "aircraft_noise_reduction.pdf",
+    "doc_title": "Aircraft Noise Reduction",
+    "page_num": 25,
+    "total_pages": 25,
+    "text_snippet": "REPORT DOCUMENTATION PAGE Form Approved OMB No. 0704-0188 2.  REPORT TYPE  Technical Memorandum  4.  TITLE AND SUBTITLE Derivation of Formulations 1 and 1A of Farassat 5a. CONTRACT NUMBER  6.  AUTHOR(S) F. Farassat  7.  PERFORMING ORGANIZATION NAME(S) AND ADDRESS(ES) NASA Langley Research Center Ham",
+    "pdf_path": "data\\pdfs\\aircraft_noise_reduction.pdf"
+  },
+  "42": {
+    "filename": "ion_propulsion_deep_space.pdf",
+    "doc_title": "Ion Propulsion Deep Space",
+    "page_num": 1,
+    "total_pages": 3,
+    "text_snippet": "International Space Station Power System  Telemetry Compared With Analytically  Derived Data for Shadowed Cases This article highlights fiscal year 2002 work performed by NASA Glenn Research Center  personnel to validate algorithms and data developed in-house to predict shadowing effects  on the Int",
+    "pdf_path": "data\\pdfs\\ion_propulsion_deep_space.pdf"
+  },
+  "43": {
+    "filename": "ion_propulsion_deep_space.pdf",
+    "doc_title": "Ion Propulsion Deep Space",
+    "page_num": 2,
+    "total_pages": 3,
+    "text_snippet": "Video frame and SPACE-generated geometry and shadow patterns. Long description of figure On the left side of the image is a video frame, captured from a  space shuttle camera, which shows the shuttle\u2019s shadow being cast onto an ISS solar  array. The ISS was in a free-drift mode performing a structur",
+    "pdf_path": "data\\pdfs\\ion_propulsion_deep_space.pdf"
+  },
+  "44": {
+    "filename": "ion_propulsion_deep_space.pdf",
+    "doc_title": "Ion Propulsion Deep Space",
+    "page_num": 3,
+    "total_pages": 3,
+    "text_snippet": "Find out more about the research of Glenn\u2019s Power and Propulsion Office  http://space-power.grc.nasa.gov/ppo/about/index.html. Glenn contact: James Fincannon, 216-433-5405, Homer.J.Fincannon@nasa.gov  Author: H. James Fincannon Headquarters program office: OSF Programs/Projects: ISS",
+    "pdf_path": "data\\pdfs\\ion_propulsion_deep_space.pdf"
+  },
+  "45": {
+    "filename": "multimodal_satellite_analysis.pdf",
+    "doc_title": "Multimodal Satellite Analysis",
+    "page_num": 1,
+    "total_pages": 16,
+    "text_snippet": "Document-Level Machine Translation with Large Language Models Longyue Wang1\u2217 Chenyang Lyu2\u2217 Tianbo Ji3\u2217 Zhirui Zhang1\u2217 Dian Yu1 Shuming Shi1 Zhaopeng Tu1 1Tencent AI Lab 2MBZUAI 3Dublin City University {vinnylywang, jackzrzhang, shumingshi, zptu}@tencent.com chenyang.lyu@mbzuai.ac.ae, tianbo.ji2@mai",
+    "pdf_path": "data\\pdfs\\multimodal_satellite_analysis.pdf"
+  },
+  "46": {
+    "filename": "multimodal_satellite_analysis.pdf",
+    "doc_title": "Multimodal Satellite Analysis",
+    "page_num": 2,
+    "total_pages": 16,
+    "text_snippet": "ditionally, the model is trained on a large dialogue dataset, which allows it to learn the patterns and conventions of human communication, further im- proving its ability to document-level understanding and generation (as shown in Figure 1). In this paper, we are particularly interested in how LLMs",
+    "pdf_path": "data\\pdfs\\multimodal_satellite_analysis.pdf"
+  },
+  "47": {
+    "filename": "multimodal_satellite_analysis.pdf",
+    "doc_title": "Multimodal Satellite Analysis",
+    "page_num": 3,
+    "total_pages": 16,
+    "text_snippet": "ID Domain Source Language |D| |S| |W| |W|/|D| 1 News WMT2022 Zh\u21d2En 38 505 16.1K/18.5K 424 Social 25 478 16.4K/13.3K 656 Fiction mZPRT Zh\u21d2En 12 857 17.1K/16.6K 1,425 Q&A 182 1,171 15.0K/22.1K 82 2 TED IWSLT2015 Zh\u21d2En 62 6,047 116.9K/101.5K 1,885 IWSLT2017 En\u21d2De 23 2,271 38.1K/33.8K 1,657 News News Co",
+    "pdf_path": "data\\pdfs\\multimodal_satellite_analysis.pdf"
+  },
+  "48": {
+    "filename": "multimodal_satellite_analysis.pdf",
+    "doc_title": "Multimodal Satellite Analysis",
+    "page_num": 4,
+    "total_pages": 16,
+    "text_snippet": "ID BLEU\u2191 TER\u2193 COMET\u2191 d-BLEU\u2191 CTT\u2191 AZPT\u2191 News Fiction News Fiction News Fiction News Fiction Fiction Fiction Base 25.5 12.4 62.7 85.0 0.420 0.095 28.2 15.4 0.19 0.39 P1 25.8 13.9 63.8 82.8 0.483 0.124 28.7 17.0 0.29 0.41 P2 26.2 13.8 61.4 81.8 0.479 0.155 28.8 16.5 0.28 0.41 P3 26.5 14.4 61.1 81.1 0.",
+    "pdf_path": "data\\pdfs\\multimodal_satellite_analysis.pdf"
+  },
+  "49": {
+    "filename": "multimodal_satellite_analysis.pdf",
+    "doc_title": "Multimodal Satellite Analysis",
+    "page_num": 5,
+    "total_pages": 16,
+    "text_snippet": "Model Automatic (d-BLEU) Human (General/Discourse) News Social Fiction Q&A Ave. News Social Fiction Q&A Ave. Google 27.7 35.4 16.0 12.0 22.8 1.9/2.0 1.2/1.3 2.1/2.4 1.5/1.5 1.7/1.8 DeepL 30.3 33.4 16.1 11.9 22.9 2.2/2.2 1.3/1.1 2.4/2.6 1.6/1.5 1.9/1.9 Tencent 29.3 38.8 20.7 15.0 26.0 2.3/2.2 1.5/1.5",
+    "pdf_path": "data\\pdfs\\multimodal_satellite_analysis.pdf"
+  },
+  "50": {
+    "filename": "multimodal_satellite_analysis.pdf",
+    "doc_title": "Multimodal Satellite Analysis",
+    "page_num": 6,
+    "total_pages": 16,
+    "text_snippet": "Model ZH\u21d2EN EN\u21d2DE TED TED News Europarl BLEU d-BLEU BLEU d-BLEU BLEU d-BLEU BLEU d-BLEU MCN 19.1 25.7 25.1 29.1 24.9 27.0 30.4 32.6 G-Trans - - 25.1 27.2 25.5 27.1 32.4 34.1 Sent2Sent 19.2 25.8 25.2 29.2 25.0 27.0 31.7 33.8 MR-Doc2Sent 19.4 25.8 25.2 29.2 25.0 26.7 32.1 34.2 MR-Doc2Doc - 25.9 - 29.3",
+    "pdf_path": "data\\pdfs\\multimodal_satellite_analysis.pdf"
+  },
+  "51": {
+    "filename": "multimodal_satellite_analysis.pdf",
+    "doc_title": "Multimodal Satellite Analysis",
+    "page_num": 7,
+    "total_pages": 16,
+    "text_snippet": "ID Prompt P4 Given an SRC text:{D}. Which one is the correct TGT translation as follows: [T1], . .. , [Tm]. Why? Table 6: The prompt for probing discourse knowledge encoded in LLMs. SRC and TGT denote source and target languages, respectively. D represents a document contains several sentences. T1 .",
+    "pdf_path": "data\\pdfs\\multimodal_satellite_analysis.pdf"
+  },
+  "52": {
+    "filename": "multimodal_satellite_analysis.pdf",
+    "doc_title": "Multimodal Satellite Analysis",
+    "page_num": 8,
+    "total_pages": 16,
+    "text_snippet": "Subset GPT-3.5 GPT-4 Prediction Explanation r\u03d5 Prediction Explanation r\u03d5 deixis 58.0 18.0 0.293 \u221789.0 \u221793.0 0.279 lex.c 42.0 11.0 0.089 \u221772.0 \u221786.0 0.293 ell.infl 75.0 58.0 0.398 71.0 \u221791.0 0.184 ell.VP 74.0 75.0 0.448 82.0 \u221794.0 0.539 Table 8: Human evaluation results of GPT-3.5 and GPT-4 on contra",
+    "pdf_path": "data\\pdfs\\multimodal_satellite_analysis.pdf"
+  },
+  "53": {
+    "filename": "multimodal_satellite_analysis.pdf",
+    "doc_title": "Multimodal Satellite Analysis",
+    "page_num": 9,
+    "total_pages": 16,
+    "text_snippet": "Model ZH\u21d2EN EN\u21d2RU Training Techniques in LLMs Automatic Human Probing GPT-3 3.3 n/a n/a InstructGPT + SFT 7.1 n/a n/a + FeedME-1 14.1 2.2/2.5 30.5/28.6 CodexGPT + FeedME-2 16.1 2.2/2.3 34.4/30.1 + PPO 17.2 2.6/2.7 58.0/39.4 GPT-3.5 17.4 2.8/2.9 62.3/40.5 GPT-4 18.8 2.6/2.8 78.5/91.0 Table 9: Transla",
+    "pdf_path": "data\\pdfs\\multimodal_satellite_analysis.pdf"
+  },
+  "54": {
+    "filename": "multimodal_satellite_analysis.pdf",
+    "doc_title": "Multimodal Satellite Analysis",
+    "page_num": 10,
+    "total_pages": 16,
+    "text_snippet": "bias or overlook certain phenomena, potentially impacting the comprehensiveness of our findings. In response to this concern, we strive to use an extensive array of the most recent datasets, span- ning various language pairs and domains. This broad coverage aims to encompass a wide range of linguist",
+    "pdf_path": "data\\pdfs\\multimodal_satellite_analysis.pdf"
+  },
+  "55": {
+    "filename": "multimodal_satellite_analysis.pdf",
+    "doc_title": "Multimodal Satellite Analysis",
+    "page_num": 11,
+    "total_pages": 16,
+    "text_snippet": "searchers can readily access and evaluate past versions, ensuring continuity in analysis even as new model versions emerge. Acknowledgements We are grateful to the anonymous reviewers, area chairs and ethics committee for their insightful comments and suggestions which will serve to im- prove the pa",
+    "pdf_path": "data\\pdfs\\multimodal_satellite_analysis.pdf"
+  },
+  "56": {
+    "filename": "multimodal_satellite_analysis.pdf",
+    "doc_title": "Multimodal Satellite Analysis",
+    "page_num": 12,
+    "total_pages": 16,
+    "text_snippet": "Tom Kocmi and Christian Federmann. 2023. Large language models are state-of-the-art evaluators of translation quality. arXiv preprint arXiv:2302.14520. Klaus Krippendorff. 2011. Computing krippendorff\u2019s alpha-reliability. Yinhan Liu, Jiatao Gu, Naman Goyal, Xian Li, Sergey Edunov, Marjan Ghazvininej",
+    "pdf_path": "data\\pdfs\\multimodal_satellite_analysis.pdf"
+  },
+  "57": {
+    "filename": "multimodal_satellite_analysis.pdf",
+    "doc_title": "Multimodal Satellite Analysis",
+    "page_num": 13,
+    "total_pages": 16,
+    "text_snippet": "Longyue Wang, Zhaopeng Tu, Yan Gu, Siyou Liu, Dian Yu, Qingsong Ma, Chenyang Lyu, Liting Zhou, Chao- Hong Liu, Yufeng Ma, Weiyu Chen, Yvette Graham, Bonnie Webber, Philipp Koehn, Andy Way, Yulin Yuan, and Shuming Shi. 2023c. Findings of the WMT 2023 shared task on discourse-level literary translatio",
+    "pdf_path": "data\\pdfs\\multimodal_satellite_analysis.pdf"
+  },
+  "58": {
+    "filename": "multimodal_satellite_analysis.pdf",
+    "doc_title": "Multimodal Satellite Analysis",
+    "page_num": 14,
+    "total_pages": 16,
+    "text_snippet": "A Appendix A.1 Significance Testing Machine Translation For automatic evaluations, we used the non-parametric one-tailed Wilcoxon signed-rank test (Woolson, 2007). About results in Table 4, the significance test contrasting GPT- 3.5/GPT-4 with others yields a p-value of less than 0.05, indicating th",
+    "pdf_path": "data\\pdfs\\multimodal_satellite_analysis.pdf"
+  },
+  "59": {
+    "filename": "multimodal_satellite_analysis.pdf",
+    "doc_title": "Multimodal Satellite Analysis",
+    "page_num": 15,
+    "total_pages": 16,
+    "text_snippet": "fine-tuning on human-written demonstrations and model-generated examples rated by humans with high quality. \u2022 InstructGPT (FeedME-2) (Ouyang et al., 2022): An improved version of Codex (Chen et al., 2021) with supervised fine-tuning on human-written demonstrations and human-rated examples with high",
+    "pdf_path": "data\\pdfs\\multimodal_satellite_analysis.pdf"
+  },
+  "60": {
+    "filename": "multimodal_satellite_analysis.pdf",
+    "doc_title": "Multimodal Satellite Analysis",
+    "page_num": 16,
+    "total_pages": 16,
+    "text_snippet": "Score General Quality Discourse Awareness 5 Translation passes quality control; the overall translation is excellent. Translation is very fluent with no grammatical errors and has been localized to fit target language. Word choice is accurate with no mistranslations. The translation is a 100% true t",
+    "pdf_path": "data\\pdfs\\multimodal_satellite_analysis.pdf"
+  },
+  "61": {
+    "filename": "solar_wind_analysis.pdf",
+    "doc_title": "Solar Wind Analysis",
+    "page_num": 1,
+    "total_pages": 9,
+    "text_snippet": "American Institute of Aeronautics and Astronautics  1 Near-Earth Asteroid Scout  Leslie McNutt1, Les Johnson2 and Dennon Clardy3 NASA Marshall Space Flight Center, Huntsville, Alabama, 35812, USA  Julie Castillo-Rogez4, Andreas Frick5 and Laura Jones6 Jet Propulsion Laboratory, Pasadena, California,",
+    "pdf_path": "data\\pdfs\\solar_wind_analysis.pdf"
+  },
+  "62": {
+    "filename": "solar_wind_analysis.pdf",
+    "doc_title": "Solar Wind Analysis",
+    "page_num": 2,
+    "total_pages": 9,
+    "text_snippet": "American Institute of Aeronautics and Astronautics  2 the way for future reconnaissance missions. The spacecraft architecture of the proposed Cubesat follows the  CubeSat design mentality and approach, and is primarily based on the use of Commercial Off\u0002the\u0002Shelf (COTS)  parts. Screening and testing",
+    "pdf_path": "data\\pdfs\\solar_wind_analysis.pdf"
+  },
+  "63": {
+    "filename": "solar_wind_analysis.pdf",
+    "doc_title": "Solar Wind Analysis",
+    "page_num": 3,
+    "total_pages": 9,
+    "text_snippet": "American Institute of Aeronautics and Astronautics  3 B. Potential Targets  The NEA Scout Mission Design Team has performed a broad search of possible targets that meet a variety of  requirements and in particular the targeted launch date, telecom capability, and lifetime relevant to a Class-D  miss",
+    "pdf_path": "data\\pdfs\\solar_wind_analysis.pdf"
+  },
+  "64": {
+    "filename": "solar_wind_analysis.pdf",
+    "doc_title": "Solar Wind Analysis",
+    "page_num": 4,
+    "total_pages": 9,
+    "text_snippet": "American Institute of Aeronautics and Astronautics  4 C.  Mission Concept  The science investigations are based on imaging at high and low resolution (Fig. 2). The concept of operations is  summarized in Fig. 3. Specifically, NEA Scout will accomplish:   \u0003 Astrometric measurements of the unresolved",
+    "pdf_path": "data\\pdfs\\solar_wind_analysis.pdf"
+  },
+  "65": {
+    "filename": "solar_wind_analysis.pdf",
+    "doc_title": "Solar Wind Analysis",
+    "page_num": 5,
+    "total_pages": 9,
+    "text_snippet": "American Institute of Aeronautics and Astronautics  5 Figure 3. Summary of the Concept of Operations for NEA Scout. D. Outcomes and Benefits   The particular value of this investigation to advancing NASA AES program goals and objectives and the  HEOMD Strategic Knowledge Gaps is that it will perform",
+    "pdf_path": "data\\pdfs\\solar_wind_analysis.pdf"
+  },
+  "66": {
+    "filename": "solar_wind_analysis.pdf",
+    "doc_title": "Solar Wind Analysis",
+    "page_num": 6,
+    "total_pages": 9,
+    "text_snippet": "American Institute of Aeronautics and Astronautics  6 III. Technical Approach  A. Flight System  The NEA Scout flight system is based on a \u201c6U\u201d CubeSat form factor, with a stowed envelope slightly larger  than 10x20x30cm and a mass of less than 12 kg, per specifications determined by the deployment",
+    "pdf_path": "data\\pdfs\\solar_wind_analysis.pdf"
+  },
+  "67": {
+    "filename": "solar_wind_analysis.pdf",
+    "doc_title": "Solar Wind Analysis",
+    "page_num": 7,
+    "total_pages": 9,
+    "text_snippet": "American Institute of Aeronautics and Astronautics  7 distances approaching 1 AU from Earth. However, the architecture is scalable based on the accessibility of suitable  target asteroids during the specified launch period.   NEA Scout is developing a deep-space CubeSat attitude control architecture",
+    "pdf_path": "data\\pdfs\\solar_wind_analysis.pdf"
+  },
+  "68": {
+    "filename": "solar_wind_analysis.pdf",
+    "doc_title": "Solar Wind Analysis",
+    "page_num": 8,
+    "total_pages": 9,
+    "text_snippet": "American Institute of Aeronautics and Astronautics  8 V. The NEA Scout solar sail will be based on the  technology developed and flown by the NASA  NanoSail-Dv and soon-to-be-flown Lightsail-A (The  Planetary Society).  Four 7 m stainless steel booms  wrapped on two spools (two overlapping booms per",
+    "pdf_path": "data\\pdfs\\solar_wind_analysis.pdf"
+  },
+  "69": {
+    "filename": "solar_wind_analysis.pdf",
+    "doc_title": "Solar Wind Analysis",
+    "page_num": 9,
+    "total_pages": 9,
+    "text_snippet": "American Institute of Aeronautics and Astronautics  9 References                                                             i Rivkin, A., et al. (2012) NEO/Phobos/Deimos Strategic Knowledge Gaps Special Action Team Final Report,  available at http://www.nasa.gov/exploration/library/skg.html  ii Con",
+    "pdf_path": "data\\pdfs\\solar_wind_analysis.pdf"
+  }
+}

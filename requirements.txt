@@ -1,0 +1,41 @@
+# Core RAG & ColPali
+byaldi>=0.0.6
+colpali-engine>=0.3.4
+torch>=2.1.0
+torchvision>=0.16.0
+
+# PDF processing
+pdf2image>=1.17.0
+PyMuPDF>=1.24.0           # fitz — fast PDF text extraction fallback
+Pillow>=10.0.0
+
+# Vector database
+faiss-cpu>=1.8.0           # Use faiss-gpu for CUDA environments
+
+# VLM / LLM (Answer Generation)
+google-generativeai>=0.8.0  # Gemini 1.5 Flash
+
+# Embeddings & ML utilities
+numpy>=1.26.0
+scipy>=1.13.0
+
+# Streamlit UI
+streamlit>=1.38.0
+streamlit-chat>=0.1.1
+
+# Dataset download
+requests>=2.32.0
+tqdm>=4.66.0
+
+# Evaluation
+rouge-score>=0.1.2
+bert-score>=0.3.13
+
+# Utilities
+python-dotenv>=1.0.0
+loguru>=0.7.2
+pydantic>=2.7.0
+
+# Development
+pytest>=8.0.0
+black>=24.0.0
